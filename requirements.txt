@@ -1,0 +1,3 @@
+# Install the package, prior fitting, ATAC annotation and notebook tools.
+# Dependency names and version constraints are defined in pyproject.toml.
+-e .[cluster,atac,notebooks]
