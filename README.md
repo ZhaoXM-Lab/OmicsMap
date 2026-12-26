@@ -103,6 +103,18 @@ pass `mapping_kwargs={"random_state": 2}` to `run_mapping` if those branches nee
 fixed seed, and record the choice. The PPI kernel is not passed into the optimizer
 by default; PPI can still affect feature expansion during preprocessing.
 
+## Acknowledgements
+
+Portions of OmicsMap's spatial mapping and cell-type
+abundance estimation code were adapted from
+[Tangram](https://github.com/broadinstitute/Tangram)
+(BSD-3-Clause) and
+[cell2location](https://github.com/BayraktarLab/cell2location)
+(Apache-2.0), respectively.
+
+We thank the original developers for making their
+source code publicly available.
+
 The notebooks are templates for user-supplied datasets and contain no saved
 execution outputs. Run them with your own inputs and retain the selected package
 versions alongside the results for reproducibility.
